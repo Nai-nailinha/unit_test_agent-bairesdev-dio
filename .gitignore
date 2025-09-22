@@ -1,0 +1,24 @@
+# Ambiente virtual
+venv/
+.env
+
+# Arquivos Python compilados
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Cache de testes
+.cache/
+.pytest_cache/
+
+# Configuração local
+*.log
+*.sqlite3
+
+# VS Code configs
+.vscode/
+
+# MacOS e Windows lixo
+.DS_Store
+Thumbs.db
